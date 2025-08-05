@@ -2,7 +2,8 @@
 
 
 "PROJECT'S DESCRIPTION"
-
+- Para este proyceto desarrollaremos una solucion de software para la facilitar la gestion de torneos de basketball de inicio a fin. Nuestra aplicacion 
+podra
 
 
 
