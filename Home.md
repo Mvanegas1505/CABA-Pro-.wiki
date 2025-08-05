@@ -1,10 +1,12 @@
 # 📋 CABA PRO WIKI 
 
+- Para este proyecto desarrollaremos una solución de software para facilitar la gestión de torneos de basketball de inicio a fin. Nuestra aplicación 
+tendra las herramientas necesarias para poder realizar las siguientes funciones:
 
-"PROJECT'S DESCRIPTION"
-- Para este proyceto desarrollaremos una solucion de software para la facilitar la gestion de torneos de basketball de inicio a fin. Nuestra aplicacion 
-podra
-
+   - Gestionar arbitros (Crear, eliminar, agendar)
+   - Gestionar partidos (Crear, eliminar, agendar, modificar)
+   - Gestionar pagos (Liquidar, cobrar, generar factura)
+   - Gestionar notificaciones (Notificar, aceptar asignación, rechazar asignación)
 
 
 ## MEMBERS
