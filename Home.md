@@ -30,6 +30,7 @@ tendra las herramientas necesarias para poder realizar las siguientes funciones:
 - [Programming Rules](P-Rules)
 - [Interesting Functionalities](IF)
 - [Screenshots](SS)
+- [C4 DIAGRAMS](C4)
 
 ---
 
