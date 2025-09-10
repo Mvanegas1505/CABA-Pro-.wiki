@@ -16,9 +16,9 @@ tendra las herramientas necesarias para poder realizar las siguientes funciones:
 
 ---
 
-# 📑 Deliverables
+# 📑 About Project:
 
- - [Deliverable 01](Deliverable-01)
+ - [Interesting Functionalities](Deliverable-01)
 
  - [Deliverable 02](Deliverable-02)
 
